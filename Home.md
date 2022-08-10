@@ -1,3 +1,2 @@
-Welcome to the gating wiki!
-
-Please find information about gating in the [Minerva Analysis Wiki](https://github.com/labsyspharm/minerva_analysis/wiki/Gating).
+Welcome!
+Please find information about gating (istallation, data import, usage) in the [Minerva Analysis Wiki](https://github.com/labsyspharm/minerva_analysis/wiki/Gating).
